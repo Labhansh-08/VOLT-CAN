@@ -1,0 +1,15 @@
+# Operating-system and editor temporary files
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local editor state (keep shared project configuration trackable)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Project-local generated build output
+/Firmware/build/
+/Tools/build/
